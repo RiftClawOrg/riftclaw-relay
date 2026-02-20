@@ -1,0 +1,29 @@
+{
+  "name": "riftclaw-relay",
+  "version": "1.0.0",
+  "description": "RiftClaw WebSocket Relay - Stateless message router for federated world traversal",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "echo 'Tests not implemented yet'"
+  },
+  "keywords": [
+    "riftclaw",
+    "metaverse",
+    "websocket",
+    "relay",
+    "federation"
+  ],
+  "author": "RiftClaw Team",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
